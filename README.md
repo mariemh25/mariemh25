@@ -10,7 +10,9 @@
 <p><samp>powered by curiosity, creativity &amp; code ♡</samp></p>
 
   <a href="https://www.linkedin.com/in/mariem-helmy/"><img src="https://img.shields.io/badge/LinkedIn-EDA6C4?style=flat-square&amp;logo=linkedin&amp;logoColor=392337" alt="LinkedIn" /></a>
-  <a href="mailto:mariemh636@gmail.com"><img src="https://img.shields.io/badge/Email-EDA6C4?style=flat-square&amp;logo=gmail&amp;logoColor=392337" alt="Email" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mariemh636@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EDA6C4?style=flat-square&amp;logo=gmail&amp;logoColor=392337" alt="Email" />
+</a>
   <a href="https://github.com/mariemh25?tab=repositories"><img src="https://img.shields.io/badge/Repositories-DDB9E7?style=flat-square&amp;logo=github&amp;logoColor=392337" alt="Repositories" /></a>
 </div>
 
