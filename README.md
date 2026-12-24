@@ -22,33 +22,17 @@
 
 ### ♡ a little about me
 
-<table>
-<tr>
-<td width="65%" valign="middle">
-
 ```python
 mariem = {
     "name": "Mariem Helmy Mostafa",
-    "degree": "Robotics & AI",
+    "degree": "Robotics & Artificial Intelligence",
     "university": "Helwan National University",
     "graduation": 2027,
-    "focus": [
-        "AI Engineering",
-        "Machine Learning",
-        "AI Agents & RAG",
-        "Automation"
-    ]
+    "focus": ["AI Engineering", "Machine Learning",
+              "AI Agents", "RAG", "Automation"],
+    "learning": ["LLM Applications", "Intelligent Systems"]
 }
 ```
-
-</td>
-<td align="center" valign="middle">
-
-![Animated cat](https://raw.githubusercontent.com/mariemh25/mariemh25/main/assets/animated-cat.gif)
-
-</td>
-</tr>
-</table>
 
 
 <div align="center">
