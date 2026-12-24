@@ -7,7 +7,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=18&amp;duration=3200&amp;pause=1000&amp;color=E9A6C7&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=45&amp;lines=Robotics+%26+Artificial+Intelligence;AI+Agents+%7C+Machine+Learning+%7C+Automation;Building+intelligent+things%2C+one+line+at+a+time" alt="Robotics and AI undergraduate · AI agents · Machine learning · Automation" />
   </a>
 
-  <p><samp>Helwan National University · Egypt · Class of 2027</samp></p>
+<p><samp>powered by curiosity, creativity &amp; code ♡</samp></p>
 
   <a href="https://www.linkedin.com/in/mariem-helmy/"><img src="https://img.shields.io/badge/LinkedIn-EDA6C4?style=flat-square&amp;logo=linkedin&amp;logoColor=392337" alt="LinkedIn" /></a>
   <a href="mailto:mariemh636@gmail.com"><img src="https://img.shields.io/badge/Email-EDA6C4?style=flat-square&amp;logo=gmail&amp;logoColor=392337" alt="Email" /></a>
@@ -33,8 +33,6 @@ mariem = {
     "learning": ["LLM Applications", "Intelligent Systems"]
 }
 ```
-
-
 <div align="center">
   <img src="./assets/blush.webp" width="100%" height="5" alt="" />
 </div>
@@ -49,10 +47,8 @@ mariem = {
   <img src="https://img.shields.io/badge/FastAPI-F3B9CE?style=flat-square&amp;logo=fastapi&amp;logoColor=482A3D" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Docker-F3B9CE?style=flat-square&amp;logo=docker&amp;logoColor=482A3D" alt="Docker" />
 </div>
-
 <details>
 <summary><b>Explore more tools &amp; technologies ♡</b></summary>
-
 <div align="center">
   <b><samp>languages</samp></b><br />
   <img src="https://img.shields.io/badge/JavaScript-F3B9CE?style=flat-square&amp;logo=javascript&amp;logoColor=482A3D" alt="JavaScript" />
@@ -88,44 +84,12 @@ mariem = {
   <img src="./assets/blush.webp" width="100%" height="5" alt="" />
 </div>
 
-### ♡ my projects
 
-| Project | Description |
-| :--- | :--- |
-| [Smart Customer Support](https://github.com/mariemh25/smart-customer-support) | AI-powered email automation with n8n and LLM agents |
-| [Smart Attendance System](https://github.com/mariemh25/smart-attendance-system) | Face recognition and automated attendance |
-| [SANAD — Arabic Text Summarization](https://github.com/mariemh25/SANAD-Arabic-Text-Summarization) | Qwen, LoRA fine-tuning and NLP evaluation |
-| [Real Estate Price Prediction](https://github.com/mariemh25/Real-Estate-Price-Prediction-ML-Project) | Machine learning and property price prediction |
-
-<details>
-<summary><b>See more projects ♡</b></summary>
-
-| Project | Description |
-| :--- | :--- |
-| [Credit Card Customer Segmentation](https://github.com/mariemh25/Credit-Card-Customer-Segmentation-ML-project) | Customer clustering and data analysis |
-| [Student Performance Insights](https://github.com/mariemh25/student-performance-insights) | Kaggle competition, predictive modeling and EDA |
-| [Coin Counting & Classification](https://github.com/mariemh25/coin-counting-classification) | Computer vision and object classification |
-| [Smart Parking Gate](https://github.com/mariemh25/rtos-smart-parking-gate-esp32) | Embedded automation with ESP32 and FreeRTOS |
-
-</details>
-
-<div align="center">
-  <a href="https://github.com/mariemh25?tab=repositories">View all repositories ↗</a>
-</div>
-
-<div align="center">
-  <img src="./assets/blush.webp" width="100%" height="5" alt="" />
-</div>
-
-### ✦ github activity
+### ✦ most-used languages
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=mariemh25&amp;show_icons=true&amp;hide_border=true&amp;bg_color=161B22&amp;title_color=F3B9CE&amp;text_color=E8D9E4&amp;icon_color=DEC1EB&amp;rank_icon=github" alt="GitHub stats" />
 <img width="43%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariemh25&amp;layout=compact&amp;hide_border=true&amp;bg_color=161B22&amp;title_color=F3B9CE&amp;text_color=E8D9E4" alt="Most-used languages" />
-<br /><br />
-<img width="80%" src="https://streak-stats.demolab.com/?user=mariemh25&amp;background=161B22&amp;hide_border=true&amp;ring=F3B9CE&amp;fire=F3B9CE&amp;currStreakLabel=F3B9CE&amp;sideLabels=E8D9E4&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=DEC1EB" alt="Contribution streak" />
-
 </div>
 
 <div align="center">
